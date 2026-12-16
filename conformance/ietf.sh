@@ -6,7 +6,7 @@
 #               decoder; `decodeOption_eq_reference` proves it computes the
 #               reference decoder's function, so this also covers the model.)
 #   uncommon/ — edge-case set: report pass/skip per file (not merge-gating;
-#               triaged as future completeness work, PLAN.md §9).
+#               triaged as future completeness work).
 # Usage: conformance/ietf.sh <path-to-flac-test-files>
 set -uo pipefail
 cd "$(dirname "$0")/.."

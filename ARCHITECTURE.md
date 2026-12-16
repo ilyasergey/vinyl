@@ -2,8 +2,7 @@
 
 Vinyl is a formally verified FLAC codec in pure Lean 4. This document
 explains how the repository is organized and *why* — the layering is the
-methodology (see `PLAN.md` for the full technical plan, milestones, and
-theorem stack).
+methodology.
 
 ## The idea in one paragraph
 
@@ -26,7 +25,6 @@ base in `conformance/` and `bench/`.
 
 ```
 vinyl/
-├── PLAN.md              # the complete working plan (normative for agents)
 ├── CLAUDE.md            # workflow rules: no sorry on master, logging, commits
 ├── ARCHITECTURE.md      # this file
 ├── lean-toolchain       # pinned Lean version (4.33.0)
@@ -101,7 +99,7 @@ Three kinds of code, three different obligations:
    `decodeOption_eq_reference` / `decode_ok_iff_reference`
    (`Flac/Spec/Decode.lean`).
 
-3. **`Flac/Spec/`** — the theorem stack, proven bottom-up (PLAN.md §4):
+3. **`Flac/Spec/`** — the theorem stack, proven bottom-up:
    - **L0** bit I/O round-trips (done),
    - **L1** primitive codes: zigzag, Rice/RICE2, escapes, coded numbers (done),
    - **L2** residual partitions with divisibility certificates (done),
@@ -405,7 +403,7 @@ bytes (`Flac.Encode.pcmBytes_deinterleave`).
 
 ## Trusted vs. tested
 
-Trusted (PLAN.md §10): the Lean kernel and compiler, plus our reading of
+Trusted: the Lean kernel and compiler, plus our reading of
 RFC 9639. Tested but not verified: MD5 (a conformance checksum, not part of
 the losslessness claim — validated against the RFC 1321 suite) and CRC-8/16
 (the encoder writes them by construction, the decoder recomputes the same

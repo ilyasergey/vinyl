@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Rigs 3-5 (PLAN.md §9):
+# Rigs 3-5:
 #   Rig 3 — decoder totality fuzz: random bytes and truncations must never
 #           crash/hang the decoder (clean accept or clean reject only).
 #   Rig 4 — structure-aware fuzz: bit-flipped valid streams must never

@@ -381,9 +381,6 @@ run over a batch of signals, is
 
 - [`ARCHITECTURE.md`](ARCHITECTURE.md) — how the repository is organized
   and why (the trusted/tested split, the theorem layering L0–L6).
-- [`PLAN.md`](PLAN.md) — the complete working plan: capstone statement,
-  scope, theorem stack, known hard points, fuzzing/conformance rigs,
-  milestones.
 - [`COVERAGE.md`](COVERAGE.md) — feature-by-feature RFC 9639 coverage
   and conformance-corpus results.
 - [`docs/README.md`](docs/README.md) — the hardening notes: one

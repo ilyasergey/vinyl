@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Conformance smoke test (Rigs 1-2 of PLAN.md §6, M2/M3 profile: mono 16-bit).
+# Conformance smoke test (Rigs 1-2, M2/M3 profile: mono 16-bit).
 #
 # Rig 1 (our encoder -> their decoder): every stream we emit must pass
 #   `flac -t` (which verifies frame CRCs and the STREAMINFO MD5) and decode

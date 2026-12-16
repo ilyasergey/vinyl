@@ -6,7 +6,7 @@ against libFLAC (the `flac` CLI, developed against 1.5.0; any ≥ 1.4
 works). Three rigs live in this directory, one more in `scripts/`:
 
 - [`smoke.sh`](smoke.sh) — both directions on synthetic signals
-  (PLAN.md §6 rigs 1–2): every Vinyl stream must pass `flac -t`
+  (rigs 1–2): every Vinyl stream must pass `flac -t`
   (CRC-8/16 + MD5) and decode byte-identically with libFLAC;
   libFLAC-encoded streams must decode byte-identically with Vinyl.
 - [`ietf.sh`](ietf.sh) — the RFC 9639 companion test-file corpus
@@ -14,7 +14,7 @@ works). Three rigs live in this directory, one more in `scripts/`:
   usage: `conformance/ietf.sh <path-to-flac-test-files>`. The
   must-decode `subset/` set is a merge gate; results are summarized in
   [`COVERAGE.md`](../COVERAGE.md).
-- [`fuzz.sh`](fuzz.sh) — PLAN.md §9 rigs 3–5, `fuzz.sh [iterations]`
+- [`fuzz.sh`](fuzz.sh) — rigs 3–5, `fuzz.sh [iterations]`
   (default 200): random bytes and truncations must never crash or hang
   the decoder (totality); bit-flipped valid streams must be cleanly
   rejected or decoded, with CRCs catching most corruptions; and random
