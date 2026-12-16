@@ -248,7 +248,5 @@ proposes.
 
 ## See also
 
-- [`PROGRESS.md`](../PROGRESS.md): per-session log; sessions 17+ cover
-  the audit fixes.
 - [`scripts/check.sh`](../scripts/check.sh): the merge gate enforcing the
   convention tier (proof hygiene, totality lint, pinned capstone names).

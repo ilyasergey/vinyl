@@ -28,7 +28,6 @@ base in `conformance/` and `bench/`.
 vinyl/
 ├── PLAN.md              # the complete working plan (normative for agents)
 ├── CLAUDE.md            # workflow rules: no sorry on master, logging, commits
-├── PROGRESS.md          # per-session log: what landed, what's blocked, next
 ├── ARCHITECTURE.md      # this file
 ├── lean-toolchain       # pinned Lean version (4.33.0)
 ├── lakefile.toml        # lake package: lib Flac, lib FlacTest, exe flactest

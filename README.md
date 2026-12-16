@@ -94,8 +94,7 @@ that used to buy that guarantee is gone, and with it 30% of encode time.
 
 What is left is speed under the same proof obligations, and — as a stretch
 goal — two-sided verification against RFC 9639, deriving the decoder's accept
-set from the prose rather than from Vinyl's own reference model. See
-[`PROGRESS.md`](PROGRESS.md) for the session log. In short:
+set from the prose rather than from Vinyl's own reference model. In short:
 bit-level I/O, CRCs, MD5, Rice coding, all subframe types (CONSTANT /
 VERBATIM / FIXED / LPC), 1–8 channels with stereo decorrelation, wasted
 bits, and the buffered production decoder are all done and under the
@@ -395,7 +394,6 @@ run over a batch of signals, is
 - [`bench/README.md`](bench/README.md) — compression and speed
   benchmarks vs libFLAC, with plots.
 - [`CLAUDE.md`](CLAUDE.md) — contributor/agent workflow rules.
-- [`PROGRESS.md`](PROGRESS.md) — per-session development log.
 
 ## License
 

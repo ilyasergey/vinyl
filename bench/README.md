@@ -89,7 +89,7 @@ Corpus rate wins the tie for three reasons, in order of weight:
    A headline must not depend on how the corpus was cut up.
 2. **It is the wall clock.** Encoding this corpus really does take 1.78× longer.
 3. **It is already the ratchet.** The thread-scaling tables, the parallel
-   speedup figures and the performance targets in `PROGRESS.md` are all corpus
+   speedup figures and the performance targets are all corpus
    rates.
 
 Per-unit medians are still worth reading — for *ratio*, where the median unit
