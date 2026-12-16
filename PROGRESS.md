@@ -2316,3 +2316,9 @@ stage-to-stage comparisons, marked as measured on the M2.
 
 **Next:** unchanged from session 22 — spec-validation adoption path;
 optionally relocate the CLI out of the test package.
+
+## 2026-12-16 — add Apache-2.0 licence
+
+Added `LICENSE` (Apache License 2.0, same text as kim-em/lean-zip, copyright line set to this
+project's author) and a `## License` section at the end of `README.md`. No code, proof, or test
+changes. Nothing blocked. Next step unchanged from the previous entry.

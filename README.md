@@ -396,3 +396,7 @@ run over a batch of signals, is
   benchmarks vs libFLAC, with plots.
 - [`CLAUDE.md`](CLAUDE.md) — contributor/agent workflow rules.
 - [`PROGRESS.md`](PROGRESS.md) — per-session development log.
+
+## License
+
+Apache 2.0. See [`LICENSE`](LICENSE).
