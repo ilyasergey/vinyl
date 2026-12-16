@@ -390,7 +390,6 @@ run over a batch of signals, is
   testing and fuzzing rigs against libFLAC.
 - [`bench/README.md`](bench/README.md) — compression and speed
   benchmarks vs libFLAC, with plots.
-- [`CLAUDE.md`](CLAUDE.md) — contributor/agent workflow rules.
 
 ## License
 

@@ -25,7 +25,6 @@ base in `conformance/` and `bench/`.
 
 ```
 vinyl/
-├── CLAUDE.md            # workflow rules: no sorry on master, logging, commits
 ├── ARCHITECTURE.md      # this file
 ├── lean-toolchain       # pinned Lean version (4.33.0)
 ├── lakefile.toml        # lake package: lib Flac, lib FlacTest, exe flactest
@@ -413,7 +412,6 @@ the standard is covered by golden vectors and, later, the conformance rigs).
 ## Working on this repo
 
 - Build: `lake build` · Tests: `lake exe flactest`
-- Read `CLAUDE.md` before contributing; the short version: no `sorry`
-  reaches `master`, log every session in `PROGRESS.md`, commit per
-  self-contained unit, and where PLAN.md disagrees with RFC 9639 the RFC
-  wins (then fix PLAN.md).
+- Contribution rules: no `sorry` and no new `axiom` reaches `master`,
+  commit per self-contained unit, and RFC 9639 is the authority on the
+  format.
