@@ -2690,9 +2690,3 @@ run in `List.lengthTR` under `chunkChannels`.
   `sampleRate = 0` closure shows the conformance-tightening template generalises to STREAMINFO fields.
 - The `10 - file starting at frame header.flac` "uncommon" IETF case remains a deliberate non-support
   (no `fLaC`/STREAMINFO), outside the must-decode gate; unrelated to any change here.
-
-## 2026-12-16 — optimizations branch: add Apache-2.0 licence
-
-Added `LICENSE` (Apache License 2.0, same text as kim-em/lean-zip, copyright line set to this
-project's author) and a `## License` section at the end of `README.md`. No code, proof, or test
-changes. Nothing blocked. Next step unchanged from the previous entry.
